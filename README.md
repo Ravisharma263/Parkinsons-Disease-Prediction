@@ -4,7 +4,6 @@ This project focuses on predicting Parkinson's Disease using machine learning te
 
 Dataset Link: https://www.kaggle.com/datasets/debasisdotcom/parkinson-disease-detection
 <br>
-NoteBook Link: https://github.com/Warishayat/Parkinson-s-Disease-Prediction
 
 ## Features
 
